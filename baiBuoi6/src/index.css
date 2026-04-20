@@ -1,0 +1,32 @@
+:root {
+  --font-main: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --font-heading: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(23, 169, 147, 0.18), transparent 30%),
+    radial-gradient(circle at 90% 20%, rgba(239, 153, 79, 0.18), transparent 35%),
+    #f4f8f9;
+  color: #14333b;
+  min-height: 100vh;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+body[data-theme='dark'] {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(23, 169, 147, 0.16), transparent 30%),
+    radial-gradient(circle at 90% 20%, rgba(239, 153, 79, 0.12), transparent 35%),
+    #0f1b1e;
+  color: #d7eceb;
+}
+
+#root {
+  min-height: 100vh;
+}
